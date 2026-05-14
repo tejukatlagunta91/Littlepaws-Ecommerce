@@ -1,4 +1,4 @@
-# Little Paws 
+# Little Paws- Ecommerce
 
 ## Project Overview
 Little Paws is a dynamic web-based application developed using PHP and MySQL that simulates an online pet product platform. The project demonstrates server-side development concepts such as database connectivity, session handling, and cart-based workflows.
